@@ -1,0 +1,17 @@
+{
+  "name": "graphql-catalog-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small catalog API built with Apollo Server 2",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": "10.13.x"
+  },
+  "dependencies": {
+    "apollo-server": "2.2.2",
+    "graphql": "14.0.2"
+  }
+}
